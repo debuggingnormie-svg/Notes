@@ -1,5 +1,6 @@
 {
   "artifactType": "ARTIFACT_TYPE_OTHER",
-  "summary": "Interview script explaining SOLID principles with code examples.",
-  "updatedAt": "2026-02-08T17:10:27.022444900Z"
+  "summary": "Added JUnit testing explanation with codebase examples.",
+  "updatedAt": "2026-02-08T18:19:17.906951600Z",
+  "version": "2"
 }

@@ -46,6 +46,18 @@ Here is a structured way to explain how you applied SOLID principles in your Sho
 **Show them this code:**
 *   **Separation:** `UserService.java` vs `OrderService.java` - Distinct interfaces with distinct methods.
 
+### Specific Example: Separation of OrderController and DeliveryController
+
+**Question:** "Why did you separate OrderController and DeliveryController?"
+
+**Answer (using SRP & ISP):**
+> "I separated them to follow the **Single Responsibility Principle**.
+>
+> *   **OrderController** is responsible for the **Transactional** lifecycle: creating an order, browsing history, and cancelling orders. It answers 'What did the user buy?'.
+> *   **DeliveryController** is responsible for the **Fulfillment** lifecycle: updating tracking numbers, assigning carriers, and handling logistics status. It answers 'Where is the package now?'.
+>
+> By separating them, I ensure that changes to logistics integration (like adding a new shipping provider) don't risk breaking the order placement logic. It also keeps my API endpoints clean and organized by domain."
+
 ---
 
 ## 5. Dependency Inversion Principle (DIP)
@@ -56,3 +68,40 @@ Here is a structured way to explain how you applied SOLID principles in your Sho
 
 **Show them this code:**
 *   **Controller:** `OrderController.java` (lines 22-23) - `private final OrderService orderService;` (Interface reference, not class).
+
+---
+
+## Testing: JUnit & Mockito Explained
+
+**Concept:** "How do I ensure my code works without breaking things?"
+
+**How to say it:**
+> "I use **JUnit 5** for defining tests and **Mockito** for isolating the component I'm testing. In `OrderControllerTest`, I wanted to test the Controller logic *without* actually hitting the database or running complex service logic. I used Mockito to create 'fake' versions of my services."
+
+**Key Annotations Used (Refer to `OrderControllerTest.java`):**
+
+1.  **`@ExtendWith(MockitoExtension.class)`** (Line 32)
+    *   **Purpose:** Tells JUnit to enable Mockito. It initializes all the `@Mock` and `@InjectMocks` fields before running the tests.
+
+2.  **`@Mock`** (Lines 35, 38)
+    *   **Purpose:** Creates a "dummy" version of a dependency (like `OrderService`).
+    *   **Why:** We don't want the *real* `OrderService` because that would talk to the database. We just want an object that *looks* like `OrderService` but does exactly what we tell it to do.
+
+3.  **`@InjectMocks`** (Line 47)
+    *   **Purpose:** Creates an instance of the class we are testing (`OrderController`) and injects the `@Mock` objects into it.
+    *   **Why:** This automatically wires up `OrderController` with the fake `OrderService` so we don't have to do it manually.
+
+4.  **`@BeforeEach`** (Line 53)
+    *   **Purpose:** Runs before *every single test method*.
+    *   **Why:** I use it to reset the test data (like creating a fresh `OrderRequestDTO`) so that one test doesn't accidentally affect another.
+
+5.  **`@Test`** (Lines 66, 79, 98)
+    *   **Purpose:** Marks a method as a test case so JUnit knows to run it.
+
+6.  **`when(...).thenReturn(...)`** (Line 68)
+    *   **Purpose:** "Training" the mock.
+    *   **Meaning:** "When `orderService.createOrder` is called with any `OrderRequestDTO`, return this specific `orderResponse` object immediately."
+
+7.  **`verify(...)`** (Line 76)
+    *   **Purpose:** Verification.
+    *   **Meaning:** "Check to make sure that `orderService.createOrder` was actually called exactly once."
