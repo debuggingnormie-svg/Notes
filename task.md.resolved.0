@@ -1,0 +1,10 @@
+# Task List: SOLID Principles Explanation
+
+- [x] Explore codebase structure <!-- id: 0 -->
+- [/] Identify examples for each SOLID principle <!-- id: 1 -->
+    - [ ] Single Responsibility Principle (SRP) <!-- id: 2 -->
+    - [ ] Open/Closed Principle (OCP) <!-- id: 3 -->
+    - [ ] Liskov Substitution Principle (LSP) <!-- id: 4 -->
+    - [ ] Interface Segregation Principle (ISP) <!-- id: 5 -->
+    - [ ] Dependency Inversion Principle (DIP) <!-- id: 6 -->
+- [ ] Create detailed explanation with code references <!-- id: 7 -->
