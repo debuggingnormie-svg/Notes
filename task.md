@@ -23,3 +23,7 @@
     - [x] Analyze `JwtUtils` for cryptographic details <!-- id: 20 -->
     - [x] Document JWT generation and validation flow <!-- id: 21 -->
     - [x] Create `annotations_and_jwt.md` artifact <!-- id: 22 -->
+- [x] Explain AOP Usage <!-- id: 23 -->
+    - [x] Check for explicit aspects <!-- id: 24 -->
+    - [x] Explain implicit AOP (Transactional, Security) <!-- id: 25 -->
+    - [x] Create `aop_explanation.md` artifact <!-- id: 26 -->

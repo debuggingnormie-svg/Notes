@@ -23,3 +23,7 @@
     - [x] Analyze [JwtUtils](file:///d:/zFinal%20Evaluation/ShopSphere_03/backend/src/main/java/com/shopsphere/api/security/JwtUtils.java#15-72) for cryptographic details <!-- id: 20 -->
     - [x] Document JWT generation and validation flow <!-- id: 21 -->
     - [x] Create `annotations_and_jwt.md` artifact <!-- id: 22 -->
+- [x] Explain AOP Usage <!-- id: 23 -->
+    - [x] Check for explicit aspects <!-- id: 24 -->
+    - [x] Explain implicit AOP (Transactional, Security) <!-- id: 25 -->
+    - [x] Create [aop_explanation.md](file:///C:/Users/SANKET/.gemini/antigravity/brain/5820ce18-e48b-453d-a667-69d111ab065a/aop_explanation.md) artifact <!-- id: 26 -->
