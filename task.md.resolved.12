@@ -1,0 +1,32 @@
+# Task List for Interview Prep
+
+- [x] Analyze backend structure <!-- id: 0 -->
+    - [x] List directories and identify key modules <!-- id: 1 -->
+    - [x] Read security configuration <!-- id: 2 -->
+    - [x] Read controller and service examples <!-- id: 3 -->
+    - [x] Read repository and entity examples <!-- id: 4 -->
+- [x] Generate 100 Interview Questions <!-- id: 5 -->
+    - [x] Draft questions on Spring Boot Basics <!-- id: 6 -->
+    - [x] Draft questions on Project Architecture <!-- id: 7 -->
+    - [x] Draft questions on Security (JWT, Auth) <!-- id: 8 -->
+    - [x] Draft questions on Data (JPA, MySQL) <!-- id: 9 -->
+    - [x] Draft questions on Services and Logic <!-- id: 10 -->
+    - [x] Compile into a single artifact <!-- id: 11 -->
+- [x] Create Detailed Interview Guide <!-- id: 12 -->
+    - [x] Draft Architecture & Patterns Section (layers, DTOs, IoC) <!-- id: 13 -->
+    - [x] Draft Security Deep Dive (JWT, Filters, CORS) <!-- id: 14 -->
+    - [x] Draft Database & JPA Section (Relationships, Transactal) <!-- id: 15 -->
+    - [x] Draft REST & Controller Logic (Exception handling, Status codes) <!-- id: 16 -->
+    - [x] Compile into [interview_preparation_guide.md](file:///C:/Users/SANKET/.gemini/antigravity/brain/5820ce18-e48b-453d-a667-69d111ab065a/interview_preparation_guide.md) <!-- id: 17 -->
+- [x] Create Annotations & JWT Deep Dive <!-- id: 18 -->
+    - [x] Scan codebase for all annotations <!-- id: 19 -->
+    - [x] Analyze [JwtUtils](file:///d:/zFinal%20Evaluation/ShopSphere_03/backend/src/main/java/com/shopsphere/api/security/JwtUtils.java#15-72) for cryptographic details <!-- id: 20 -->
+    - [x] Document JWT generation and validation flow <!-- id: 21 -->
+    - [x] Create `annotations_and_jwt.md` artifact <!-- id: 22 -->
+- [x] Explain AOP Usage <!-- id: 23 -->
+    - [x] Check for explicit aspects <!-- id: 24 -->
+    - [x] Explain implicit AOP (Transactional, Security) <!-- id: 25 -->
+    - [x] Create [aop_explanation.md](file:///C:/Users/SANKET/.gemini/antigravity/brain/5820ce18-e48b-453d-a667-69d111ab065a/aop_explanation.md) artifact <!-- id: 26 -->
+- [x] Explain Order & Delivery Flow <!-- id: 27 -->
+    - [x] Read Order and Delivery Controllers & Services <!-- id: 28 -->
+    - [x] Create [order_delivery_logic.md](file:///C:/Users/SANKET/.gemini/antigravity/brain/5820ce18-e48b-453d-a667-69d111ab065a/order_delivery_logic.md) with line-by-line analysis <!-- id: 29 -->

@@ -27,3 +27,6 @@
     - [x] Check for explicit aspects <!-- id: 24 -->
     - [x] Explain implicit AOP (Transactional, Security) <!-- id: 25 -->
     - [x] Create [aop_explanation.md](file:///C:/Users/SANKET/.gemini/antigravity/brain/5820ce18-e48b-453d-a667-69d111ab065a/aop_explanation.md) artifact <!-- id: 26 -->
+- [x] Explain Order & Delivery Flow <!-- id: 27 -->
+    - [x] Read Order and Delivery Controllers & Services <!-- id: 28 -->
+    - [x] Create [order_delivery_logic.md](file:///C:/Users/SANKET/.gemini/antigravity/brain/5820ce18-e48b-453d-a667-69d111ab065a/order_delivery_logic.md) with line-by-line analysis <!-- id: 29 -->
