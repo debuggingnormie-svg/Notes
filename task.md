@@ -18,3 +18,8 @@
     - [x] Draft Database & JPA Section (Relationships, Transactal) <!-- id: 15 -->
     - [x] Draft REST & Controller Logic (Exception handling, Status codes) <!-- id: 16 -->
     - [x] Compile into `interview_preparation_guide.md` <!-- id: 17 -->
+- [x] Create Annotations & JWT Deep Dive <!-- id: 18 -->
+    - [x] Scan codebase for all annotations <!-- id: 19 -->
+    - [x] Analyze `JwtUtils` for cryptographic details <!-- id: 20 -->
+    - [x] Document JWT generation and validation flow <!-- id: 21 -->
+    - [x] Create `annotations_and_jwt.md` artifact <!-- id: 22 -->
